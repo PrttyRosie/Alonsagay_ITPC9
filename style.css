@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Background using soft maroon + gold tones */
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: linear-gradient(135deg, #800000, #d4a017, #ffffff);
+    background-size: 300% 300%;
+    animation: bgMove 12s infinite alternate ease-in-out;
+
+    font-family: "Poppins", sans-serif;
+}
+
+/* Background slow animation */
+@keyframes bgMove {
+    0% { background-position: left top; }
+    100% { background-position: right bottom; }
+}
+
+/* MAIN CARD */
+.card {
+    background: #ffffffdd;
+    padding: 35px 35px;
+    text-align: center;
+    border-radius: 18px;
+    width: 90%;
+    max-width: 450px;
+
+    box-shadow: 0 12px 30px rgba(0,0,0,0.25);
+    backdrop-filter: blur(6px);
+
+    border-top: 6px solid #800000;
+    border-bottom: 6px solid #d4a017;
+
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+/* LOGO */
+.logo-container img {
+    width: 160px;
+    height: auto;
+    margin-bottom: 20px;
+}
+
+/* TEXT */
+.description p {
+    margin: 8px 0;
+    font-size: 17px;
+    color: #333;
+}
+
+/* Specific Text Styling */
+.year {
+    font-weight: 600;
+    font-size: 20px;
+    font-family: "Merriweather", serif;
+    color: #800000;
+}
+
+.sem {
+    font-size: 18px;
+    font-weight: 500;
+    color: #444;
+}
+
+.subject {
+    margin-top: 12px;
+    font-size: 19px;
+    font-weight: 600;
+    color: #b8860b;
+}
+
+/* Fade animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ------------------------------- */
+/* 📱 MOBILE RESPONSIVE STYLING   */
+/* ------------------------------- */
+@media (max-width: 480px) {
+    .card {
+        padding: 25px 20px;
+        border-radius: 15px;
+    }
+
+    .logo-container img {
+        width: 135px;
+    }
+
+    .year {
+        font-size: 18px;
+    }
+
+    .sem, .subject {
+        font-size: 16px;
+    }
+
+    .description p {
+        font-size: 15px;
+    }
+}
+
+/* ------------------------------- */
+/* 💻 LARGE SCREEN / DESKTOP      */
+/* ------------------------------- */
+@media (min-width: 1024px) {
+    .card {
+        max-width: 520px;
+        padding: 45px 55px;
+    }
+
+    .logo-container img {
+        width: 200px;
+    }
+
+    .year {
+        font-size: 24px;
+    }
+
+    .sem {
+        font-size: 20px;
+    }
+
+    .subject {
+        font-size: 22px;
+    }
+
+    .description p {
+        font-size: 19px;
+    }
+}
